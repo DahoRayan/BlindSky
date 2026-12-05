@@ -1,0 +1,153 @@
+support,itemsets,size
+0.3333333333333333,frozenset({'u_g_bin=high'}),1
+0.3333333333333333,frozenset({'u_g_bin=low'}),1
+0.3333333333333333,frozenset({'u_g_bin=mid'}),1
+0.3333333333333333,frozenset({'g_r_bin=high'}),1
+0.3333353455110328,frozenset({'g_r_bin=low'}),1
+0.3333313211556339,frozenset({'g_r_bin=mid'}),1
+0.3333333333333333,frozenset({'r_i_bin=high'}),1
+0.3333333333333333,frozenset({'r_i_bin=low'}),1
+0.3333333333333333,frozenset({'r_i_bin=mid'}),1
+0.3333333333333333,frozenset({'i_z_bin=high'}),1
+0.33333936986643165,frozenset({'i_z_bin=low'}),1
+0.33332729680023504,frozenset({'i_z_bin=mid'}),1
+0.25000100608884973,frozenset({'r_bin=r_Q1'}),1
+0.25000100608884973,frozenset({'r_bin=r_Q2'}),1
+0.24999698173345083,frozenset({'r_bin=r_Q3'}),1
+0.25000100608884973,frozenset({'r_bin=r_Q4'}),1
+0.09531685762233034,"frozenset({'g_r_bin=high', 'u_g_bin=high'})",2
+0.10677419744292457,"frozenset({'g_r_bin=low', 'u_g_bin=high'})",2
+0.1312422782680784,"frozenset({'g_r_bin=mid', 'u_g_bin=high'})",2
+0.07401795667378977,"frozenset({'r_i_bin=high', 'u_g_bin=high'})",2
+0.10420867087614241,"frozenset({'r_i_bin=low', 'u_g_bin=high'})",2
+0.15510670578340113,"frozenset({'r_i_bin=mid', 'u_g_bin=high'})",2
+0.09193237473187732,"frozenset({'i_z_bin=high', 'u_g_bin=high'})",2
+0.09603118070563048,"frozenset({'i_z_bin=low', 'u_g_bin=high'})",2
+0.14536977789582553,"frozenset({'i_z_bin=mid', 'u_g_bin=high'})",2
+0.14353265965623957,"frozenset({'r_bin=r_Q1', 'u_g_bin=high'})",2
+0.09307126730975866,"frozenset({'r_bin=r_Q2', 'u_g_bin=high'})",2
+0.05952222852704568,"frozenset({'r_bin=r_Q3', 'u_g_bin=high'})",2
+0.15066180524534484,"frozenset({'u_g_bin=low', 'g_r_bin=high'})",2
+0.0970332451999501,"frozenset({'g_r_bin=low', 'u_g_bin=low'})",2
+0.0856382828880384,"frozenset({'u_g_bin=low', 'g_r_bin=mid'})",2
+0.16822811656142977,"frozenset({'r_i_bin=high', 'u_g_bin=low'})",2
+0.0945421692080471,"frozenset({'u_g_bin=low', 'r_i_bin=low'})",2
+0.07056304756385647,"frozenset({'r_i_bin=mid', 'u_g_bin=low'})",2
+0.13976988735829238,"frozenset({'u_g_bin=low', 'i_z_bin=high'})",2
+0.12163412975326678,"frozenset({'i_z_bin=low', 'u_g_bin=low'})",2
+0.07192931622177418,"frozenset({'i_z_bin=mid', 'u_g_bin=low'})",2
+0.06047197640117994,"frozenset({'u_g_bin=low', 'r_bin=r_Q2'})",2
+0.10083223669648714,"frozenset({'r_bin=r_Q3', 'u_g_bin=low'})",2
+0.14926132956653668,"frozenset({'r_bin=r_Q4', 'u_g_bin=low'})",2
+0.08735467046565816,"frozenset({'u_g_bin=mid', 'g_r_bin=high'})",2
+0.1295279028681581,"frozenset({'g_r_bin=low', 'u_g_bin=mid'})",2
+0.11645075999951708,"frozenset({'u_g_bin=mid', 'g_r_bin=mid'})",2
+0.09108726009811378,"frozenset({'r_i_bin=high', 'u_g_bin=mid'})",2
+0.13458249324914381,"frozenset({'u_g_bin=mid', 'r_i_bin=low'})",2
+0.10766357998607573,"frozenset({'r_i_bin=mid', 'u_g_bin=mid'})",2
+0.10163107124316363,"frozenset({'u_g_bin=mid', 'i_z_bin=high'})",2
+0.1156740594075344,"frozenset({'i_z_bin=low', 'u_g_bin=mid'})",2
+0.1160282026826353,"frozenset({'i_z_bin=mid', 'u_g_bin=mid'})",2
+0.08370055576348058,"frozenset({'r_bin=r_Q1', 'u_g_bin=mid'})",2
+0.09645776237791112,"frozenset({'u_g_bin=mid', 'r_bin=r_Q2'})",2
+0.08964251650991803,"frozenset({'r_bin=r_Q3', 'u_g_bin=mid'})",2
+0.06353249868202361,"frozenset({'r_bin=r_Q4', 'u_g_bin=mid'})",2
+0.1321115390342352,"frozenset({'r_i_bin=high', 'g_r_bin=high'})",2
+0.06966360413220812,"frozenset({'r_i_bin=low', 'g_r_bin=high'})",2
+0.13155819016689002,"frozenset({'r_i_bin=mid', 'g_r_bin=high'})",2
+0.13679588871852452,"frozenset({'g_r_bin=high', 'i_z_bin=high'})",2
+0.08211093538092536,"frozenset({'i_z_bin=low', 'g_r_bin=high'})",2
+0.11442650923388346,"frozenset({'i_z_bin=mid', 'g_r_bin=high'})",2
+0.08334842466607911,"frozenset({'r_bin=r_Q1', 'g_r_bin=high'})",2
+0.09412162406886478,"frozenset({'g_r_bin=high', 'r_bin=r_Q2'})",2
+0.10081815145259108,"frozenset({'r_bin=r_Q3', 'g_r_bin=high'})",2
+0.05504513314579837,"frozenset({'r_bin=r_Q4', 'g_r_bin=high'})",2
+0.12024773931835468,"frozenset({'r_i_bin=high', 'g_r_bin=low'})",2
+0.14839005662268046,"frozenset({'g_r_bin=low', 'r_i_bin=low'})",2
+0.06469754956999763,"frozenset({'r_i_bin=mid', 'g_r_bin=low'})",2
+0.10384044235714544,"frozenset({'g_r_bin=low', 'i_z_bin=high'})",2
+0.14999577442683118,"frozenset({'i_z_bin=low', 'g_r_bin=low'})",2
+0.07949912872705614,"frozenset({'i_z_bin=mid', 'g_r_bin=low'})",2
+0.06323469638250694,"frozenset({'r_bin=r_Q1', 'g_r_bin=low'})",2
+0.06210787687082222,"frozenset({'g_r_bin=low', 'r_bin=r_Q2'})",2
+0.06897342718130124,"frozenset({'r_bin=r_Q3', 'g_r_bin=low'})",2
+0.1390193450764024,"frozenset({'r_bin=r_Q4', 'g_r_bin=low'})",2
+0.08097405498074346,"frozenset({'r_i_bin=high', 'g_r_bin=mid'})",2
+0.11527967257844475,"frozenset({'r_i_bin=low', 'g_r_bin=mid'})",2
+0.1370775935964457,"frozenset({'r_i_bin=mid', 'g_r_bin=mid'})",2
+0.09269700225766338,"frozenset({'g_r_bin=mid', 'i_z_bin=high'})",2
+0.10123266005867511,"frozenset({'i_z_bin=low', 'g_r_bin=mid'})",2
+0.13940165883929542,"frozenset({'i_z_bin=mid', 'g_r_bin=mid'})",2
+0.10341788504026368,"frozenset({'r_bin=r_Q1', 'g_r_bin=mid'})",2
+0.09377150514916273,"frozenset({'g_r_bin=mid', 'r_bin=r_Q2'})",2
+0.08020540309955852,"frozenset({'r_bin=r_Q3', 'g_r_bin=mid'})",2
+0.05593652786664896,"frozenset({'r_bin=r_Q4', 'g_r_bin=mid'})",2
+0.12860028894871764,"frozenset({'r_i_bin=high', 'i_z_bin=high'})",2
+0.12404270645949285,"frozenset({'r_i_bin=high', 'i_z_bin=low'})",2
+0.08069033792512284,"frozenset({'i_z_bin=mid', 'r_i_bin=high'})",2
+0.07652311790958884,"frozenset({'r_bin=r_Q3', 'r_i_bin=high'})",2
+0.1890360461513077,"frozenset({'r_bin=r_Q4', 'r_i_bin=high'})",2
+0.12318753093723213,"frozenset({'r_i_bin=low', 'i_z_bin=high'})",2
+0.1190625666533863,"frozenset({'i_z_bin=low', 'r_i_bin=low'})",2
+0.09108323574271492,"frozenset({'i_z_bin=mid', 'r_i_bin=low'})",2
+0.0931336448184412,"frozenset({'r_bin=r_Q1', 'r_i_bin=low'})",2
+0.10653877265209045,"frozenset({'r_i_bin=low', 'r_bin=r_Q2'})",2
+0.09680385694221429,"frozenset({'r_bin=r_Q3', 'r_i_bin=low'})",2
+0.08154551344738356,"frozenset({'r_i_bin=mid', 'i_z_bin=high'})",2
+0.0902340967535525,"frozenset({'r_i_bin=mid', 'i_z_bin=low'})",2
+0.16155372313239727,"frozenset({'i_z_bin=mid', 'r_i_bin=mid'})",2
+0.1323892195567575,"frozenset({'r_bin=r_Q1', 'r_i_bin=mid'})",2
+0.1001662058779735,"frozenset({'r_i_bin=mid', 'r_bin=r_Q2'})",2
+0.07667000688164773,"frozenset({'r_bin=r_Q3', 'r_i_bin=mid'})",2
+0.07752115804850958,"frozenset({'i_z_bin=high', 'r_bin=r_Q2'})",2
+0.09950621159255817,"frozenset({'r_bin=r_Q3', 'i_z_bin=high'})",2
+0.11478467686438325,"frozenset({'r_bin=r_Q4', 'i_z_bin=high'})",2
+0.06671777598023236,"frozenset({'r_bin=r_Q1', 'i_z_bin=low'})",2
+0.08680333377601243,"frozenset({'i_z_bin=low', 'r_bin=r_Q2'})",2
+0.08648540969950139,"frozenset({'r_bin=r_Q3', 'i_z_bin=low'})",2
+0.09333285041068547,"frozenset({'r_bin=r_Q4', 'i_z_bin=low'})",2
+0.14176194328073502,"frozenset({'i_z_bin=mid', 'r_bin=r_Q1'})",2
+0.08567651426432771,"frozenset({'i_z_bin=mid', 'r_bin=r_Q2'})",2
+0.0640053604413913,"frozenset({'i_z_bin=mid', 'r_bin=r_Q3'})",2
+0.0570593230229348,"frozenset({'r_i_bin=mid', 'g_r_bin=high', 'u_g_bin=high'})",3
+0.051354799245030926,"frozenset({'r_bin=r_Q1', 'g_r_bin=high', 'u_g_bin=high'})",3
+0.05377544901745363,"frozenset({'g_r_bin=low', 'r_i_bin=low', 'u_g_bin=high'})",3
+0.07351692442662996,"frozenset({'r_i_bin=mid', 'g_r_bin=mid', 'u_g_bin=high'})",3
+0.06931348521250609,"frozenset({'i_z_bin=mid', 'g_r_bin=mid', 'u_g_bin=high'})",3
+0.06437962549348658,"frozenset({'r_bin=r_Q1', 'g_r_bin=mid', 'u_g_bin=high'})",3
+0.09237907818115233,"frozenset({'i_z_bin=mid', 'r_i_bin=mid', 'u_g_bin=high'})",3
+0.09161646283306571,"frozenset({'r_bin=r_Q1', 'r_i_bin=mid', 'u_g_bin=high'})",3
+0.09061238616104665,"frozenset({'i_z_bin=mid', 'r_bin=r_Q1', 'u_g_bin=high'})",3
+0.07352698531512715,"frozenset({'r_i_bin=high', 'u_g_bin=low', 'g_r_bin=high'})",3
+0.0685528820421189,"frozenset({'u_g_bin=low', 'g_r_bin=high', 'i_z_bin=high'})",3
+0.0581036432489426,"frozenset({'r_bin=r_Q3', 'u_g_bin=low', 'g_r_bin=high'})",3
+0.057805840949425924,"frozenset({'r_i_bin=high', 'g_r_bin=low', 'u_g_bin=low'})",3
+0.06968372590920249,"frozenset({'r_bin=r_Q4', 'g_r_bin=low', 'u_g_bin=low'})",3
+0.06344597504094782,"frozenset({'r_i_bin=high', 'u_g_bin=low', 'i_z_bin=high'})",3
+0.07008213709369102,"frozenset({'r_i_bin=high', 'i_z_bin=low', 'u_g_bin=low'})",3
+0.1161529577000004,"frozenset({'r_bin=r_Q4', 'r_i_bin=high', 'u_g_bin=low'})",3
+0.050499623722770205,"frozenset({'r_i_bin=low', 'u_g_bin=low', 'i_z_bin=high'})",3
+0.06848849235573692,"frozenset({'r_bin=r_Q4', 'u_g_bin=low', 'i_z_bin=high'})",3
+0.057497977761412064,"frozenset({'r_bin=r_Q4', 'i_z_bin=low', 'u_g_bin=low'})",3
+0.06968976244230081,"frozenset({'g_r_bin=low', 'u_g_bin=mid', 'r_i_bin=low'})",3
+0.05942363181977327,"frozenset({'g_r_bin=low', 'i_z_bin=low', 'u_g_bin=mid'})",3
+0.0521093658823198,"frozenset({'i_z_bin=low', 'u_g_bin=mid', 'r_i_bin=low'})",3
+0.06081404661008423,"frozenset({'r_i_bin=high', 'g_r_bin=high', 'i_z_bin=high'})",3
+0.06480419498806779,"frozenset({'i_z_bin=mid', 'r_i_bin=mid', 'g_r_bin=high'})",3
+0.05376538812895645,"frozenset({'r_bin=r_Q1', 'r_i_bin=mid', 'g_r_bin=high'})",3
+0.06238756957104396,"frozenset({'r_i_bin=high', 'i_z_bin=low', 'g_r_bin=low'})",3
+0.0991057882303702,"frozenset({'r_bin=r_Q4', 'r_i_bin=high', 'g_r_bin=low'})",3
+0.05932302293480142,"frozenset({'i_z_bin=low', 'g_r_bin=low', 'r_i_bin=low'})",3
+0.06331920784588328,"frozenset({'r_bin=r_Q4', 'g_r_bin=low', 'i_z_bin=high'})",3
+0.0564556697131037,"frozenset({'r_bin=r_Q4', 'i_z_bin=low', 'g_r_bin=low'})",3
+0.07815700620153167,"frozenset({'i_z_bin=mid', 'r_i_bin=mid', 'g_r_bin=mid'})",3
+0.06687271366308901,"frozenset({'r_bin=r_Q1', 'r_i_bin=mid', 'g_r_bin=mid'})",3
+0.07107212852181402,"frozenset({'i_z_bin=mid', 'r_bin=r_Q1', 'g_r_bin=mid'})",3
+0.06946842289536273,"frozenset({'r_bin=r_Q4', 'r_i_bin=high', 'i_z_bin=high'})",3
+0.08384140820244117,"frozenset({'r_bin=r_Q4', 'r_i_bin=high', 'i_z_bin=low'})",3
+0.09562673298804364,"frozenset({'i_z_bin=mid', 'r_i_bin=mid', 'r_bin=r_Q1'})",3
+0.06988293150144675,"frozenset({'i_z_bin=mid', 'r_i_bin=mid', 'r_bin=r_Q1', 'u_g_bin=high'})",4
+0.05267076346046272,"frozenset({'r_bin=r_Q4', 'r_i_bin=high', 'g_r_bin=low', 'u_g_bin=low'})",4
+0.05335892823367017,"frozenset({'r_bin=r_Q4', 'r_i_bin=high', 'i_z_bin=low', 'u_g_bin=low'})",4
+0.051115350098797925,"frozenset({'r_bin=r_Q4', 'r_i_bin=high', 'i_z_bin=low', 'g_r_bin=low'})",4
+0.05225021832128039,"frozenset({'i_z_bin=mid', 'r_i_bin=mid', 'r_bin=r_Q1', 'g_r_bin=mid'})",4
